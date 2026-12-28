@@ -1,26 +1,35 @@
-# AI & ML Internship – Zenshin Technology
+# Data Science & Machine Learning Internship – Zenshin Technology
 
 ## About
-This repository documents my learning journey and daily tasks during my Artificial Intelligence and Machine Learning internship at **Zenshin Technology**.
+This repository showcases my daily tasks, Python programs, and practical exercises completed as part of my Data Science and Machine Learning internship at **Zenshin Technology**.
 
 ## Objectives
-- Improve Python programming skills.
-- Understand fundamental Python concepts.
-- Develop logical thinking and problem-solving skills.
-- Gain practical experience through daily coding tasks.
-- Build a strong foundation in Artificial Intelligence and Machine Learning.
+- Strengthen Python programming fundamentals.
+- Learn data manipulation and analysis.
+- Understand Data Science concepts and techniques.
+- Explore Machine Learning algorithms.
+- Improve logical thinking and problem-solving skills.
+- Gain hands-on experience through daily tasks.
 
-## Technologies Used
+## Technologies & Libraries
 - Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
 - Google Colab
 - Jupyter Notebook
-- GitHub
 
-## Repository Structure
-Daily Python tasks, practice programs, and implementations are organized by day or topic.
+## Repository Contents
+- Daily Python programming tasks
+- Python fundamentals and exercises
+- Data Science practice
+- Data analysis and visualization
+- Machine Learning implementations
 
 ## Learning Outcomes
-This internship helps me strengthen my programming knowledge, improve coding efficiency, and gain practical exposure to AI and ML concepts.
+Develop practical programming skills, understand data-driven approaches, and gain foundational knowledge of Data Science and Machine Learning through hands-on practice.
 
-**Internship:** Artificial Intelligence & Machine Learning  
+**Internship Domain:** Data Science & Machine Learning  
 **Organization:** Zenshin Technology
